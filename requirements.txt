@@ -1,0 +1,10 @@
+Python
+FastAPI 
+Qdrant
+
+# LLM API 
+# Ollama
+LangGraph 
+Ragas 
+Streamlit
+Docker
